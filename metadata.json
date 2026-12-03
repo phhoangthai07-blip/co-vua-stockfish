@@ -1,0 +1,6 @@
+{
+  "name": "Cờ Vua Đấu Máy & Phân Tích Stockfish",
+  "description": "Game cờ vua đấu với máy giao diện chuẩn Chess.com với hiệu ứng phản hồi vật lý, chấm điểm thế cờ Stockfish 19, biểu đồ diễn biến, phân loại 10 mức nước đi, độ chính xác và nhận xét Coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
